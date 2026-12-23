@@ -1,0 +1,34 @@
+   h1 {color:#fcf245
+		}
+
+   body {color: #fbfaf8;
+   background-color: #111e23;
+   font-family: arial;
+   }
+
+   p {color: #d7d0cf
+   }
+
+	.aperture {color: #db9901
+	}
+
+	#portal {background-color: #f3f3f3;
+		 color:#474747;
+		 width: 200px;
+		 text-align: center;
+    }   
+
+	a:link{color: #49e8ee;
+	       font-weight: 800;
+    }
+
+	a:visited {color: #9cf9f9;
+    }
+	a:hover {background-color: #091418;
+			 color: #fcfcfa ;
+			 font-weight: 700;
+			 font-size: 1.5em;
+	}
+	a:active {color: #fbf9b1;
+			  font-weight: 700;
+	}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mileage Calculator</title>
+</head>
+<body>
+  <h1>Mileage Calculator</h1>
+  <div id="results"></div>
+  <script>
+    function isValidNumber(value) {
+      return !isNaN(value) && value > 0;
+    }
+
+    let name = prompt("Enter your first name:");
+    let miles = parseFloat(prompt("Enter the number of miles you drove:"));
+    let gallons = parseFloat(prompt("Enter the number of gallons you consumed:"));
+
+    if (isValidNumber(miles) && isValidNumber(gallons)) {
+      let mpg = miles / gallons;
+      document.getElementById("results").innerHTML = `
+        <p>Hello, ${name}!</p>
+        <p>You drove ${miles} miles and used ${gallons} gallons of gas.</p>
+        <p>Your miles per gallon (MPG) is: ${mpg.toFixed(2)}</p>
+      `;
+    } else {
+      document.getElementById("results").innerHTML = "<p>Invalid input. Please enter valid numbers for miles and gallons.</p>";
+    }
+  </script>
+</body>

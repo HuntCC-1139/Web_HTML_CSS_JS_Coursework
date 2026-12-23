@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Insurance Quote</title>
+</head>
+<body>
+<style>
+table, th, td {
+  border: 1px solid black;
+    border-collapse: collapse;
+}
+</style>
+
+<h1> Our insurance rates </h1>
+
+<table>
+
+  <tr>
+    <th>Current Age</th>
+    <th>Monthly Rate</th> 
+  </tr>
+  
+  <tr>
+    <td>Less than 2 years old</td>
+	<td>Not Available</td>
+  </tr>
+   <tr>
+    <td>18 years up to 40 years old</td>
+	<td>$24.00 per $10,000 increment</td>
+  </tr>
+   <tr>
+    <td>41 years up to 65 years old</td>
+	<td>$32.00 per $10,000 increment</td>
+  </tr>
+   <tr>
+	<td>41 years up to 65 years old</td>
+	<td>$42.00 per $10,000 increment</td>
+   </tr>
+    <tr>
+	<td>65 years up to 70 years old</td>
+	<td>$59.00 per $10,000 increment</td>
+   </tr>
+	 <tr>
+	<td>Over 70 years old</td>
+	 <td>	Not Available</td>
+  </tr>
+  
+</table>
+
+
+
+
+
+
+
+
+  <h2>Get Your Insurance Quote</h2>
+  <form id="insuranceForm">
+    <label for="age">Enter your age:</label>
+    <input type="number" id="age" name="age" min="1" max="134" required>
+    <br><br>
+    
+    <label for="amount">Select desired insurance amount:</label>
+    <select name="amount" id="amount" required>
+      <option value="2">$20,000</option>
+      <option value="3">$30,000</option>
+      <option value="4">$40,000</option>
+      <option value="5">$50,000</option>
+      <option value="6">$60,000</option>
+    </select>
+    <br><br>
+    
+    <button type="button" onclick="calculateRate()">Get Monthly Rate</button>
+  </form>
+
+  <p id="result"></p>
+
+ <script src="../assets/js/lab4.js"></script>
+ 
+ 
+  <h2> <a href="../index.html"> CMWEB200 Homepage </a></h2>
+  
+</body>
+</html>

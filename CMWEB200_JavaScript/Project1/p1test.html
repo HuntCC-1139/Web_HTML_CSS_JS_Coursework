@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+
+<!-- Link refs to my CSS/JS -->
+
+<link rel="stylesheet" href="../assets/css/project1.css">
+<!-- <script src="../assets/js/project1.js"></script> --> 
+
+
+
+<body>
+<h1> Welcome to project 1 the "Wolverine" slideshow! </h1> 
+<h2>Automatic Slideshow</h2> 
+<p>Change image every 3 seconds:
+
+<div class="slideshow-container">
+
+	<!-- each div section mySlides fade is seperated by each slide -->
+<div class="mySlides fade">
+  <div class="numbertext">1 / 5</div>
+  <img src="../assets/images/apocalypse.jpg" style="width:100%">
+  <div class="text">Wolverine apocalypse suit</div>
+</div>
+
+<!-- slide 2 -->
+<div class="mySlides fade">
+  <div class="numbertext">2 / 5</div>
+  <img src="../assets/images/logan.jpg" style="width:100%">
+  <div class="text">Wolverine Logan suit</div>
+</div>
+
+
+<!-- slide 3 -->
+<div class="mySlides fade">
+  <div class="numbertext">3 / 5</div>
+ <img src="../assets/images/dofp.jpg" style="width:100%">
+  <div class="text">Wolverine Days of Future Past suit</div>
+</div>
+
+<!-- slide 4 -->
+<div class="mySlides fade">
+  <div class="numbertext">4 / 5</div>
+  <img src="../assets/images/dp3hulk.jpg" style="width:100%">
+  <div class="text">Wolverine vs hulk suit</div>
+</div>
+
+
+<!-- slide 5 -->
+<div class="mySlides fade">
+  <div class="numbertext">5 / 5</div>
+  <img src="../assets/images/dp3.jpg" style="width:100%">
+  <div class="text">Wolverine Deadpool 3 suit</div>
+</div>
+
+<br>
+
+<!-- buttons on side of images -->
+<a class="prev" onclick="plusSlides(-1)">â®</a>
+<a class="next" onclick="plusSlides(1)">â¯</a>
+
+<br>
+
+
+<!-- dots on the bottom under the images showing u which one u are one -->
+<div style="text-align:center">
+  <span class="dot"  onclick="currentSlide(1)"  ></span> 
+  <span class="dot"  onclick="currentSlide(2)"></span> 
+  <span class="dot"  onclick="currentSlide(3)"></span> 
+  <span class="dot"  onclick="currentSlide(4)"></span> 
+  <span class="dot"  onclick="currentSlide(5)"></span> 
+</div>
+
+
+<script>
+let slideIndex = 0;
+showSlides();
+
+function plusSlides(n) {
+  showSlides(slideIndex += n);
+}
+
+function currentSlide(n) {
+  showSlides(slideIndex = n);
+}
+
+
+
+function showSlides() {
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+  let dots = document.getElementsByClassName("dot");
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";  
+  }
+  
+  // how it changes images 
+  slideIndex++;
+  if (slideIndex > slides.length) {slideIndex = 1}    
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex-1].style.display = "block";  
+  dots[slideIndex-1].className += " active";
+  setTimeout(showSlides, 3000); // Change image every #of seconds u choose
+					}
+
+
+</script>
+</body>
+</html> 

@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+ <head>
+
+
+  <title> project1 page 4</title>
+
+  
+<link href="assets/css/project1.css" rel="stylesheet" />
+
+<meta charset="utf-8" />
+
+ </head>
+
+  <body>
+  
+  <h1> Form Questions </h1>
+  
+  <hr>
+  
+  <div id="mySidenav" class="sidenav">
+<a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+  <h2> <a href="index.html">Home</a> </h2>	
+  <h2> <a href="page1.html">Bio</a> </h2>
+  <h2> <a href="page2.html">Albums over the years</a> </h2>
+  <h2> <a href="page3.html">Personal Favorite Album</a> </h2>
+  <h2> <a href="page4.html">Questions</a> </h2>
+  
+
+
+
+</div>  	
+	
+<span style="font-size:30px;cursor:pointer" onclick="openNav()">&#9776; Menu </span>
+
+
+
+<script>
+function openNav() {
+  document.getElementById("mySidenav").style.width = "350px";
+  document.getElementById("main").style.marginLeft = "250px";
+  
+}
+
+function closeNav() {
+  document.getElementById("mySidenav").style.width = "0";
+   document.getElementById("main").style.marginLeft = "0";
+  
+}
+</script>
+</div>
+
+	
+	
+  <form method="post" action="#demo-form-disabled">
+<input type="hidden" name="recipient" value="demo@example.com">     
+  
+	<div class="wrapper-main">
+		<label for="name">
+			<h2> Name </h2>
+		</label>
+	
+	<input 
+		type="text" 
+		Name="name" 
+		id="name" 
+		placeholder="Please-enter-your-full-name" 
+	/>
+	
+	<br/>
+	
+		<label for="email">
+			<h2> Email </h2>
+		</label>
+		
+	
+	<input 
+	type="text" 
+	Name="email" 
+	id="email"
+	placeholder="youremail@yourserver.com">
+	
+	
+<br/>
+
+
+		<label for="Subject">
+			<h2> Subject </h2>
+		</label>
+		
+	
+	<input 
+	type="text" 
+	Name="subject"
+	id="subject"
+	placeholder="enter your subject here">
+	
+	
+<br/>
+
+
+
+		<label for="Body">
+			<h2> Body </h2>
+		</label>
+		
+		
+		<textarea 
+		id="body_form" 
+		Name="Body" 
+		rows="6" 
+		cols="100"
+		placeholder="Any questions you have type them here!"
+		>
+		</textarea>
+	
+	
+	
+	<br/>
+	<br/>
+
+	<h2> Favorite album </h2>
+
+		<label for="Hybrid Theory">
+			Hybrid Theory. 2000.
+		</label>
+		<input 
+		type="radio" 
+		Name="Favorite Album" 
+		id="Hybrid Theory" 
+		value="Hybrid Theory. 2000." />
+		
+		<br/>
+		
+			<label for="Meteora">
+			Meteora. 2003.
+		</label>
+		<input 
+		type="radio" 
+		name="Favorite Album" 
+		id="Meteora" 
+		value="Meteora. 2003." />
+		<br/>
+		
+		<label for="Minutes to Midnight">
+			Minutes To Midnight. 2007.
+		</label>
+		
+		<input 
+		type="radio" 
+		name="Favorite Album" 
+		id="Minutes to Midnight" 
+		value="Minutes to Midnight. 2007." />
+		<br/>
+		
+	
+	<label for="A Thousand Suns">
+		A Thousand Suns. 2010.
+		</label>
+		<input 
+		type="radio" 
+		name="Favorite Album" 
+		id="A Thousand Suns" 
+		value="A Thousand Suns. 2010." />
+		
+		<br/>
+		
+		<label for="Living Things.">
+		Living Things. 2012.
+		</label>
+		<input 
+		type="radio" 
+		name="Favorite Album" 
+		id="Living Things" 
+		value="Living Things. 2012." />
+		
+		<br/>
+		
+		<label for="The Hunting Party.">
+			The Hunting Party. 2014.
+		</label>
+		<input 
+		type="radio" 
+		name="Favorite Album" 
+		id="The Hunting Party." 
+		value="The Hunting Party." />
+		
+		<br/>
+	
+	<label for="One More Light">
+			One More Light. 2017.
+		</label>
+		<input 
+		type="radio" 
+		name="Favorite Album" 
+		id="One More Light" 
+		value="One More Light. 2017." />
+		
+		<br/>
+		
+
+		
+		<br/>
+		
+		<h2> Coolest Band Member </h2>
+	
+	<label for="Mike Shinoda">
+			Mike Shinoda
+		</label>
+	
+	<input
+		type="checkbox" 
+		id= "Mike Shinoda" 
+		Name="Coolest Band Member" 
+		value="Mike Shinoda"
+		 />
+	
+	<label for="Chester Bennington">
+			Chester Bennington
+		</label>
+	
+	<input
+		type="checkbox" 
+		id= "Chester Bennington" 
+		Name="Coolest Band Member" 
+		value="Chester Bennington"
+		 />
+		
+		<label for="Joe Hahn">
+			Joe Hahn
+		</label>
+	
+	<input
+		type="checkbox" 
+		id= "Joe Hahn" 
+		Name="Coolest Band Member" 
+		value="Joe Hahn"
+		 />
+		
+		<label for="Rob Bourdon">
+			Rob Bourdon
+		</label>
+	
+	<input
+		type="checkbox" 
+		id= "Rob Bourdon" 
+		Name="Coolest Band Member" 
+		value="Rob Bourdon"
+		 />
+		
+		<label for="Dave Farrell">
+			Dave Farrell
+		</label>
+	
+	<input
+		type="checkbox" 
+		id= "Dave Farrell" 
+		Name="Coolest Band Member" 
+		value="Dave Farrell"
+		 />
+		
+		<label for="Brad Delson">
+			Brad Delson
+		</label>
+	
+	<input
+		type="checkbox" 
+		id= "Brad Delson" 
+		Name="Coolest Band Member" 
+		value="Brad Delson"
+		 />
+		
+		
+  
+		<br/>
+		<br/>
+	
+	
+  
+  
+  
+  <label for="Countries">
+	<h2>Country</h2>
+  </label>
+  
+  <select 
+  id="countries" 
+  name="Countries" 
+  multiple>
+		<optgroup label="Countries">
+		<option>Australia</option>
+		<option>Canada</option>
+		<option>Germany</option>
+		<option>Japan.o</option>
+		<option>Mexico</option>
+		<option>New Zealand</option>
+		<option>Sweden</option>
+		<option>Switzerland</option>
+		<option>United Kingdom</option>
+		<option>United States</option>
+</select>
+		<br />
+		<br />
+		
+		
+	
+		<input
+		type="submit"
+		name="submit-form"
+		id="submit-btn"
+		value="Submit"
+		/>
+		
+	
+</div>
+
+  
+  
+  </form>
+	
+	
+
+
+ 
+ 
+  </body>
+
+</html>

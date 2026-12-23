@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Number Input Form</title>
+</head>
+<body>
+  <h1>Enter Two Numbers</h1>
+  <form id="numberForm">
+    <label for="num1">Enter a number less than 50:</label>
+    <input type="number" id="num1" name="num1" required>
+    <br>
+    <label for="num2">Enter a number greater than 50:</label>
+    <input type="number" id="num2" name="num2" required>
+    <br>
+    <input type="submit" value="Submit">
+  </form>
+
+  <div id="result"></div>
+
+  <script>
+    document.getElementById('numberForm').addEventListener('submit', function(event) {
+      event.preventDefault();
+      
+      // Get input values
+      var num1 = parseFloat(document.getElementById('num1').value);
+      var num2 = parseFloat(document.getElementById('num2').value);
+      var resultDiv = document.getElementById('result');
+
+      // Validate inputs
+      if (isNaN(num1) || isNaN(num2)) {
+        resultDiv.innerHTML = '<p>Please enter valid numbers.</p>';
+        return;
+      }
+      if (num1 >= 50) {
+        resultDiv.innerHTML = '<p>The first number must be less than 50.</p>';
+        return;
+      }
+      if (num2 <= 50) {
+        resultDiv.innerHTML = '<p>The second number must be greater than 50.</p>';
+        return;
+      }
+
+      // Calculate results
+      var sum = num1 + num2;
+      var product = num1 * num2;
+
+      // Display results
+      resultDiv.innerHTML = `
+        <p>The first value you entered was: ${num1}</p>
+        <p>The second value you entered was: ${num2}</p>
+        <p>Those two numbers added together are: ${sum}</p>
+        <p>The two numbers multiplied are: ${product}</p>
+      `;
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<style> 
+
+	#box{
+	background: blue;
+	color: #fff;
+	width: 100px;
+	height: 100px;
+	padding: 40px;
+	text-align: center;
+	
+
+		}
+
+
+
+
+
+
+
+</style>
+
+  
+	
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Object lab</title>
+</head>
+<body>
+    <h1>Lab 5 Custom Object</h1>
+    <form id="userForm">
+	
+	 <label for="name">What is the name of your Arthopod:</label>
+        <input type="text" id="name" name="userinput2" required>
+        
+	
+	<br>
+	<br>
+	
+        <label for="legs">Enter how many legs your Arthopod has:</label>
+        <input type="number" id="legs" name="userinput1" required>
+		
+		
+	<br>
+	<br>
+		
+		<label for="size">How big is your Arthopod:</label>
+        <input type="text" id="size" name="userinput3" required>
+		
+	<br>
+	<br>	
+		
+        <button type="button" onclick="showPopup()">Submit</button>
+		
+		<br>
+		<br>
+		
+    </form>
+
+	<!-- Jquery Btn -->
+	
+	<button id="btnFadeOut">Fade Out </button>
+	
+	<br>
+	
+	<div id="box" hidden> 
+	
+	<p>This text should be effected by Jquery </p>
+	
+	</div>
+
+   <script src="../assets/js/lab5.js"></script>
+	
+	<h2> <a href="../index.html"> CMWEB200 Homepage </a></h2>
+	
+</body>
+</html>

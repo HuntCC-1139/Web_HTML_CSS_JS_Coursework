@@ -1,0 +1,5 @@
+﻿# Local editor metadata and third-party media
+.DS_Store
+Thumbs.db
+*.exe
+*.zip

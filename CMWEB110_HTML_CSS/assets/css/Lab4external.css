@@ -1,0 +1,57 @@
+
+   table {
+		 width: 400px;
+		 border-spacing: 5px;
+   
+   }
+
+	td {
+	
+		text-align: center;	
+	}
+
+	table,th,td {
+				 border: 1px solid #f4f3e7;
+				 padding: 15px;
+				border-collapse: collapse; 
+				
+	}
+
+   body {color: #00ff00;
+   background-color: #0b0b09;
+   font-family: arial;
+   }
+
+   p {color: #0000ff;
+   }
+
+    tr:nth-child(even){ 
+		background-color: #a63745;
+	}
+	
+	.tabletop {
+		width:150px;
+		height: 150px;
+		object-fit: cover;
+		
+	}
+	
+	.tabletop img{
+		width:100%;
+		height: auto;
+	}
+	
+	
+	.colort{
+		background-color: #a63745;
+	}
+	
+	.background{
+	background-image: url("../images/darkmist.jpg");
+	background-size: cover;
+	background-repeat: repeat;
+	background-attachment: fixed;
+	width:500px;
+	height: 500px;
+	
+	}

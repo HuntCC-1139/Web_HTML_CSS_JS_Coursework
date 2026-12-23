@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html ng-app="myApp">
+<head>
+    <title>AngularJS Animation</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular-animate.min.js"></script>
+    <style>
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: blue;
+            transition: all 0.5s ease-in-out;
+            position: relative;
+        }
+        .box.move {
+            left: 200px;
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <div ng-controller="MyController">
+        <button ng-click="toggleMove()">Toggle Animation</button>
+        <div class="box" ng-class="{ 'move': isMoved }"></div>
+    </div>
+
+    <script>
+    var app = angular.module('myApp', ['ngAnimate']);
+    app.controller('MyController', function($scope) {
+        $scope.isMoved = false;
+        $scope.toggleMove = function() {
+            $scope.isMoved = !$scope.isMoved;
+        };
+    });
+    </script>
+</body>
+</html>

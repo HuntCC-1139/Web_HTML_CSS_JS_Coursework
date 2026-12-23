@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+ <head>
+
+  <title>Lab 5</title>
+
+   <link href="../../assets/css/Lab5external.css" rel="stylesheet" />
+
+<meta charset="utf-8" />
+
+ </head>
+
+  <body>
+  
+  <form method="post" action="#demo-form-disabled">
+<input type="hidden" name="recipient" value="demo@example.com">     
+  
+		<label for="name">
+			Name
+		</label>
+	
+	<input 
+		type="text" 
+		name="name" 
+		id="name" 
+		placeholder="Please-enter-your-full-name" 
+	/>
+	
+	<br/>
+	
+		<label for="email">
+			Email
+		</label>
+		
+	
+	<input 
+	type="text" 
+	name="email" 
+	id="email"
+	placeholder="youremail@yourserver.com">
+	
+	
+<br/>
+
+
+		<label for="Subject">
+			Subject
+		</label>
+		
+	
+	<input 
+	type="text" 
+	name="subject"
+	id="subject"
+	placeholder="enter your subject here">
+	
+	
+<br/>
+
+
+
+		<label for="Body">
+			Body
+		</label>
+		
+		<textarea id="body_form" name="body" rows="5" cols="200"></textarea>
+	
+	
+	
+	<br/>
+	<br/>
+
+
+		<label for="eye-color-blue">
+			eye-color: blue
+		</label>
+		<input 
+		type="radio" 
+		name="eye-color" 
+		id="eye-color-blue" 
+		value="blue" />
+		
+		<br/>
+		
+			<label for="eye-color-green">
+			eye-color: green
+		</label>
+		<input 
+		type="radio" 
+		name="eye-color" 
+		id="eye-color-green" 
+		value="green" />
+		<br/>
+		
+		<label for="eye-color-brown">
+			eye-color: brown
+		</label>
+		
+		<input 
+		type="radio" 
+		name="eye-color" 
+		id="eye-color-brown" 
+		value="brown" />
+		<br/>
+		<br/>
+	
+	
+	
+	<label for="Boy">
+			Boy
+		</label>
+	
+	<input
+		type="checkbox" 
+		id= "Boy" 
+		Name="Gender" 
+		value="boy"
+		checked />
+	
+	<label for="Girl">
+			Girl
+		</label>
+	
+	<input
+		type="checkbox" 
+		id= "Girl" 
+		Name="Gender"
+		value="girl" />
+		
+  
+		<br/>
+		<br/>
+	
+	
+  
+  <label for="Shirt">
+		Shirt-size
+		</label>
+ <select name="shirt" id="shirt">
+	<optgroup label="Short">
+		<option>Small</option>
+		<option>Medium</option>
+		<option>Large</option>
+	</optgroup>
+	<optgroup label="Long">
+		<option>Small</option>
+		<option>Medium</option>
+		<option>Large</option>
+	</optgroup>
+</select> 
+  <br />
+  <br />
+  
+  
+  <label for="Countries">
+	Country
+  </label>
+  
+  <select 
+  id="countries" 
+  name="Countries" 
+  multiple>
+		<optgroup label="Countries">
+		<option>Australia</option>
+		<option>Africa</option>
+		<option>Canada</option>
+		<option>Mexico</option>
+		<option>Russia</option>
+		<option>United Kingdom</option>
+		<option>United States</option>
+</select>
+		<br />
+		<br />
+		
+		
+	
+		<input
+		type="submit"
+		name="submit-form"
+		id="submit-btn"
+		value="Submit"
+		/>
+		
+		<hr />
+
+
+  
+  
+  </form>
+  
+  
+
+
+ <a href="../../index.html"> <h2> Index/Homepage </h2> </a>
+ 
+<script type="text/javascript">
+
+/******************************************
+* Snow Effect Script- By Altan d.o.o. (http://www.altan.hr/snow/index.html)
+* Visit Dynamic Drive DHTML code library (http://www.dynamicdrive.com/) for full source code
+* Last updated Nov 9th, 05' by DD. This notice must stay intact for use
+******************************************/
+  function openwindow(){
+window.open("autumn_effect.htm","","width=350,height=500")
+}
+
+  //Configure below to change URL path to the snow image
+  var snowsrc="../assets/images/al.gif";
+  // Configure below to change number of snow to render
+  var no = 20;
+  // Configure whether snow should disappear after x seconds (0=never):
+  var hidesnowtime = 0;
+  // Configure how much snow should drop down before fading ("windowheight" or "pageheight")
+  var snowdistance = "windowheight";
+
+///////////Stop Config//////////////////////////////////
+
+  var ie4up = (document.all) ? 1 : 0;
+  var ns6up = (document.getElementById&&!document.all) ? 1 : 0;
+
+	function iecompattest(){
+	return (document.compatMode && document.compatMode!="BackCompat")? document.documentElement : document.body
+	}
+
+  var dx, xp, yp;    // coordinate and position variables
+  var am, stx, sty;  // amplitude and step variables
+  var i, doc_width = 800, doc_height = 600; 
+  
+  if (ns6up) {
+    doc_width = self.innerWidth;
+    doc_height = self.innerHeight;
+  } else if (ie4up) {
+    doc_width = iecompattest().clientWidth;
+    doc_height = iecompattest().clientHeight;
+  }
+
+  dx = new Array();
+  xp = new Array();
+  yp = new Array();
+  am = new Array();
+  stx = new Array();
+  sty = new Array();
+  snowsrc=(snowsrc.indexOf("dynamicdrive.com")!=-1)? "snow.gif" : snowsrc
+  for (i = 0; i < no; ++ i) {  
+    dx[i] = 0;                        // set coordinate variables
+    xp[i] = Math.random()*(doc_width-50);  // set position variables
+    yp[i] = Math.random()*doc_height;
+    am[i] = Math.random()*20;         // set amplitude variables
+    stx[i] = 0.02 + Math.random()/10; // set step variables
+    sty[i] = 0.7 + Math.random();     // set step variables
+		if (ie4up||ns6up) {
+      if (i == 0) {
+        document.write("<div id=\"dot"+ i +"\" style=\"POSITION: absolute; Z-INDEX: "+ i +"; VISIBILITY: visible; TOP: 15px; LEFT: 15px;\"><a href=\"http://dynamicdrive.com\"><img src='"+snowsrc+"' border=\"0\"><\/a><\/div>");
+      } else {
+        document.write("<div id=\"dot"+ i +"\" style=\"POSITION: absolute; Z-INDEX: "+ i +"; VISIBILITY: visible; TOP: 15px; LEFT: 15px;\"><img src='"+snowsrc+"' border=\"0\"><\/div>");
+      }
+    }
+  }
+
+  function snowIE_NS6() {  // IE and NS6 main animation function
+    doc_width = ns6up?window.innerWidth-10 : iecompattest().clientWidth-10;
+		doc_height=(window.innerHeight && snowdistance=="windowheight")? window.innerHeight : (ie4up && snowdistance=="windowheight")?  iecompattest().clientHeight : (ie4up && !window.opera && snowdistance=="pageheight")? iecompattest().scrollHeight : iecompattest().offsetHeight;
+	if (snowdistance=="windowheight"){
+		doc_height = window.innerHeight || iecompattest().clientHeight
+	}
+	else{
+		doc_height = iecompattest().scrollHeight
+	}
+    for (i = 0; i < no; ++ i) {  // iterate for every dot
+      yp[i] += sty[i];
+      if (yp[i] > doc_height-50) {
+        xp[i] = Math.random()*(doc_width-am[i]-30);
+        yp[i] = 0;
+        stx[i] = 0.02 + Math.random()/10;
+        sty[i] = 0.7 + Math.random();
+      }
+      dx[i] += stx[i];
+      document.getElementById("dot"+i).style.top=yp[i]+"px";
+      document.getElementById("dot"+i).style.left=xp[i] + am[i]*Math.sin(dx[i])+"px";  
+    }
+    snowtimer=setTimeout("snowIE_NS6()", 10);
+  }
+
+	function hidesnow(){
+		if (window.snowtimer) clearTimeout(snowtimer)
+		for (i=0; i<no; i++) document.getElementById("dot"+i).style.visibility="hidden"
+	}
+		
+
+if (ie4up||ns6up){
+    snowIE_NS6();
+		if (hidesnowtime>0)
+		setTimeout("hidesnow()", hidesnowtime*1000)
+		}
+		
+		</script>
+  </body>
+
+</html>

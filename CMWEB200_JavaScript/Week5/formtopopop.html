@@ -1,0 +1,27 @@
+  <form id="theForm">
+      <h2>Custome Object </h2>
+      <div>
+        <label for="theNumber">Enter an 8-digit number: </label>
+        <input type="number" minlength="1" maxlength="8" min="1" max="99999999" id="theNumber" required autofocus />
+      </div>
+      <div>
+        <input type="submit" value="Result" />
+      </div>
+    </form>
+
+<script>
+
+var theForm = document.getElementById('theForm');
+theForm.addEventListener('submit', function(event) {
+ 
+
+  var theNumber = document.getElementById("theNumber").value;
+
+
+    window.alert(theNumber);
+  }
+
+});
+
+
+</script>

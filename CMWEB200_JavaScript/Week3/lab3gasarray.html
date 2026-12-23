@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gas Mileage Calculator</title>
+</head>
+<body>
+  <h1>Gas Mileage Calculator</h1>
+  <div id="results"></div>
+  <script>
+    let milesArray = [];
+    let gallonsArray = [];
+
+    while (true) {
+      let miles = parseFloat(prompt("Enter miles driven (enter a negative value or 0 to finish):"));
+      if (miles <= 0) break;
+      let gallons = parseFloat(prompt("Enter gallons used:"));
+      if (gallons <= 0) break;
+      milesArray.push(miles);
+      gallonsArray.push(gallons);
+    }
+
+    if (milesArray.length > 0) {
+      let totalMiles = 0;
+      let totalGallons = 0;
+      let resultsHtml = "<h2>Results:</h2>";
+      resultsHtml += "<ul>";
+
+      for (let i = 0; i < milesArray.length; i++) {
+        let mileage = milesArray[i] / gallonsArray[i];
+        totalMiles += milesArray[i];
+        totalGallons += gallonsArray[i];
+        resultsHtml += `<li>Miles: ${milesArray[i]}, Gallons: ${gallonsArray[i]}, MPG: ${mileage.toFixed(2)}</li>`;
+      }
+
+      let overallMPG = totalMiles / totalGallons;
+      resultsHtml += "</ul>";
+      resultsHtml += `<p>Total Miles: ${totalMiles}</p>`;
+      resultsHtml += `<p>Total Gallons: ${totalGallons}</p>`;
+      resultsHtml += `<p>Overall MPG: ${overallMPG.toFixed(2)}</p>`;
+
+      document.getElementById("results").innerHTML = resultsHtml;
+    } else {
+      document.getElementById("results").innerHTML = "<p>No data entered.</p>";
+    }
+  </script>
+</body>

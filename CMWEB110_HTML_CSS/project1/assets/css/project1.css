@@ -1,0 +1,252 @@
+h1{
+ 	color: #c6fadc;
+	font-style: italic;
+	text-align:center;
+	 
+	font-size: 50px;
+	}
+
+	h2{
+  	color: #6a5290;
+	font-size: 38px;
+	padding-left: 5px;
+	}
+	
+	h3{
+		color: #eebbcc;
+		font-size: 28px;
+		padding-left: 5px;
+	}
+
+	body {color: #bdcbcb;
+	font-family: arial;
+	font-size: 20px;
+	background-color: #033921;
+	background-image: url(../images/eVqvCQ.jpg);
+	background-size: cover;				
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	}
+	
+	.wrapper-main{
+		width:1000px;
+		
+		margin: 0 auto;
+		padding: 10px;
+		background-color:#000000;
+		border-style: outset ;
+		
+				}
+
+	p {color: white;
+	   text-indent: 2em;
+	   font-size: 24px;
+	}
+	
+	
+   table {
+	   
+		 margin-left: auto;
+		 margin-right: auto;
+		 width: 500px;
+		 height: 500px;
+		 border-spacing: 5px;
+		 background-color: black;
+   
+   }
+
+	td {
+		
+		text-align: center;	
+	}
+
+	table,th,td {
+				 border: 2px solid #f4f3e7;
+				 padding: 20px;
+				border-collapse: collapse; 
+				
+	}
+
+
+	.band-image{
+	height: 350px;
+	width: 325px;
+	float: right;
+	border-radius: 50%; 
+    border:5px solid #fff;
+	padding: 1px;
+	margin-left:15px;
+	margin-right:15px;
+	margin-top: 10px;
+	margin-bottom: 10px;
+	clear: right;
+	;
+}
+
+.Theory-image{
+	height: 350px;
+	width: 350px;
+	float: right;
+	border: solid #2b0208 8px; 
+	padding: 1px;
+	margin-left:15px;
+	margin-right:10px;
+	margin-top: 10px;
+	margin-bottom: 10px;
+	clear: right;
+	object-fit: cover;
+	
+}
+
+.Meteora-image{
+	height: 350px;
+	width: 350px;
+	float: right;
+	border: solid #8c755d 8px; 
+	padding: 1px;
+	margin-left:15px;
+	margin-right:10px;
+	margin-top: 10px;
+	margin-bottom: 10px;
+	clear: right;
+	object-fit: cover;
+	
+}
+
+.Midnight-image{
+	height: 350px;
+	width: 350px;
+	float: right;
+	border: solid #bebebe 8px; 
+	padding: 1px;
+	margin-left:15px;
+	margin-right:10px;
+	margin-top: 10px;
+	margin-bottom: 10px;
+	clear: right;
+	object-fit: cover;
+	
+}
+
+.Suns-image{
+	height: 350px;
+	width: 350px;
+	float: right;
+	border: solid #060606 8px; 
+	padding: 1px;
+	margin-left:15px;
+	margin-right:10px;
+	margin-top: 10px;
+	margin-bottom: 10px;
+	clear: right;
+	object-fit: cover;
+	
+}
+
+.Living-image{
+	height: 350px;
+	width: 350px;
+	float: right;
+	border: solid #c32d27 8px; 
+	padding: 1px;
+	margin-left:15px;
+	margin-right:10px;
+	margin-top: 10px;
+	margin-bottom: 10px;
+	clear: right;
+	object-fit: cover;
+	
+}
+
+.Hunting-image{
+	height: 350px;
+	width: 350px;
+	float: right;
+	border: solid #8c9a88 8px; 
+	padding: 1px;
+	margin-left:15px;
+	margin-right:10px;
+	margin-top: 10px;
+	margin-bottom: 10px;
+	clear: right;
+	object-fit: cover;
+	
+}
+
+.One-image{
+	height: 350px;
+	width: 350px;
+	float: right;
+	border: solid #f9e9da 8px; 
+	padding: 1px;
+	margin-left:15px;
+	margin-right:10px;
+	margin-top: 10px;
+	margin-bottom: 10px;
+	clear: right;
+	object-fit: cover;
+	
+}
+
+.Golden-image{
+	height: 1000px;
+	width: 600px;
+	float: left;
+	border: solid #e8da79 5px; 
+	padding: 5px;
+	margin:0 auto;
+	clear: right;
+	
+}
+
+.Reanimation-image{
+	height: 1000px;
+	width: 600px;
+	float: right;
+	border: solid #d98b03 5px; 
+	padding: 5px;
+    margin:0 auto;
+	clear: right;
+	
+}
+
+.sidenav {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: #c5fadc;
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 60px;
+}
+
+.sidenav a {
+  padding: 8px 8px 8px 32px;
+  text-decoration: none;
+  font-size: 25px;
+  color: black;
+  display: block;
+  transition: 0.3s;
+}
+
+.sidenav a:hover {
+  color: #0e0429;
+   font-weight: 700;
+   font-size: 1.0em;
+}
+
+.sidenav .closebtn {
+  position: absolute;
+  top: 0;
+  right: 25px;
+  font-size: 36px;
+  margin-left: 50px;
+}
+
+@media screen and (max-height: 250px) {
+  .sidenav {padding-top: 15px;}
+  .sidenav a {font-size: 18px;}
+}

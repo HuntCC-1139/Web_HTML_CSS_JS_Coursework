@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Object lab</title>
+</head>
+<body>
+    <h1>Lab 5 Custom Object</h1>
+    <form id="userForm">
+	
+	 <label for="name">What is the name of your Arthopod:</label>
+        <input type="text" id="name" name="userinput2" required>
+        
+	
+	<br>
+	<br>
+	
+        <label for="legs">Enter how many legs your Arthopod has:</label>
+        <input type="number" id="legs" name="userinput1" required>
+		
+		
+	<br>
+	<br>
+		
+		<label for="size">How big is your Arthopod:</label>
+        <input type="text" id="size" name="userinput3" required>
+		
+	<br>
+	<br>	
+		
+        <button type="button" onclick="showPopup()">Submit</button>
+		
+		
+		
+    </form>
+
+    <script>
+        function showPopup() {
+            // Get the value of the input field from id
+            const userInput1 = document.getElementById("legs").value;
+			const userInput2 = document.getElementById("name").value;
+			const userInput3 = document.getElementById("size").value;
+
+            // Display the value in a popup
+            if (userInput1.trim() + userInput2.trim() + userInput3.trim()  === "") {
+                alert("Please Describe your Arthopod.");
+			
+            } else {					//gets value from const value
+                alert(" Your " + userInput3 + " Arthopod : " + userInput2 + " has " + userInput1 + " legs ");
+            }
+        }
+    </script>
+</body>
+</html>

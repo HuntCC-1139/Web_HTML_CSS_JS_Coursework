@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Local Storage Example</title>
+  <script type="text/javascript">
+  
+	function save() {
+  		
+  			//get the user-entered values from the two text fields:
+  			let item1 = document.getElementById("item1").value;
+  			let item2 = document.getElementById("item2").value;
+				let item3 = document.getElementById("item3").value;
+					let item4 = document.getElementById("item4").value;
+						let item5 = document.getElementById("item5").value;
+
+  			//create two local-storage keys (firstname, lastname) and assign
+  			//each the respective value from the text fields:
+  			localStorage.setItem('item1',item1);
+  			localStorage.setItem('item2',item2);
+			localStorage.setItem('item3',item3);
+			localStorage.setItem('item4',item4);
+			localStorage.setItem('item5',item5);
+			//Set the input fields to say "Value Saved"
+			document.getElementById('item1').value = "Value Saved";
+  			document.getElementById('item2').value = "Value Saved";
+			document.getElementById('item3').value = "Value Saved";
+			document.getElementById('item4').value = "Value Saved";
+			document.getElementById('item5').value = "Value Saved";
+  		}
+  	
+
+  	function set() {
+  			//set the value of each text field from the stored values:
+  			document.getElementById('item1').value = localStorage.getItem('item1');
+  			document.getElementById('item2').value = localStorage.getItem('item2');
+			document.getElementById('item3').value = localStorage.getItem('item3');
+			document.getElementById('item4').value = localStorage.getItem('item4');
+			document.getElementById('item5').value = localStorage.getItem('item5');
+  		}
+  
+
+	   
+	function erase() {
+			
+	        localStorage.removeItem('item1');
+			localStorage.removeItem('item2');
+			localStorage.removeItem('item3');
+			localStorage.removeItem('item4');
+			localStorage.removeItem('item5');
+			
+			
+			document.getElementById('item1').value = " ";
+  			document.getElementById('item2').value = " ";
+			document.getElementById('item3').value = " ";
+			document.getElementById('item4').value = " ";
+			document.getElementById('item5').value = " ";
+		}
+		
+	       
+ //Set A Cookie //
+
+function setCookie(cookieName,cookieValue,expirationDays) {
+    var d = new Date();
+    d.setTime(d.getTime() + (expirationDays*24*60*60*1000));
+    var expires = "expires=" + d.toGMTString();
+    document.cookie = cookieName + "=" + cookieValue + ";" + expires + ";path=/";
+}
+
+//Get a Cookie//
+
+function getCookie(cookieName) {
+    var name = cookieName + "=";
+    var decodedCookie = decodeURIComponent(document.cookie);
+    var ca = decodedCookie.split(';');
+    for(var i = 0; i < ca.length; i++) {
+        var c = ca[i];
+        while (c.charAt(0) == ' ') {
+            c = c.substring(1);
+        }
+        if (c.indexOf(name) == 0) {
+            return c.substring(name.length, c.length);
+        }
+    }
+    return "";
+}
+
+//Check for a Cookie//
+
+function checkCookie() {
+    var user=getCookie("username");
+    if (user != "") {
+        document.getElementById("message").innerHTML="Welcome again " + user+"!";
+    } else {
+       user = prompt("Please enter your name:","");
+       if (user != "" && user != null) {
+           setCookie("username", user, 30);
+           document.getElementById("message").innerHTML="Welcome! "+user;
+       }
+    }
+}
+
+ 
+ 
+ 
+ 
+ 
+ 
+  </script>
+</head>
+
+<body onload="checkCookie()">
+
+<!-- grabbing cookie -->
+
+ 
+    <p id="message"></p>
+
+
+
+  
+			<h1> Shopping list storage example </h1>
+  
+			<h2> Enter your items below and save them to local storage</h2>
+			
+			<label for="item1">item1</label><br>
+			<input type="text" name="item1" id="item1"><br>
+			
+			<label for="item2">item2</label><br>
+			<input type="text" name="item2" id="item2"><br>
+			
+			<label for="item3">item3</label><br>
+			<input type="text" name="item3" id="item3"><br>
+			
+			<label for="item4">item4</label><br>
+			<input type="text" name="item4" id="item4"><br>
+			
+			<label for="item5">item5</label><br>
+			<input type="text" name="item5" id="item5"><br>
+			
+			<br>
+			
+			<br>
+			<button onclick="save()">Save</button>
+			<button onclick="set()">Update from Saved</button>
+			<button onclick="erase()">Clear items from storage</button>
+ 	
+		  
+</body>
+</html>

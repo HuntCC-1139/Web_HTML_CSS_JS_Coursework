@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Lab3 Traveling</title>
+  <link rel="stylesheet" href="../assets/css/lab3.css">
+ 
+</head>
+<body>
+
+  <h1>Lab 3 Traveling Calculator</h1>
+  
+  <form id="mpgform">
+  
+    <div class="form-group">
+      <label for="name">Name?</label>
+      <input type="text" name="name" id="name" /><br /><br />
+    </div>
+	
+    <div class="form-group">
+      <label for="miles_driven">Miles Driven:</label>
+      <input type="number" name="miles_driven" id="miles_driven" /><br /><br />
+      <span class="error" id="miles_driven_error"></span>
+    </div>
+	
+    <div class="form-group">
+      <label for="gallons_used">Gallons of Gas Used:</label>
+      <input type="number" name="gallons_used" id="gallons_used" /><br /><br />
+      <span class="error" id="gallons_used_error"></span>
+    </div>
+	
+	<!-- Buttons -->
+    <button type="button" onclick="addEntry()">Add</button>
+    <button type="button" onclick="finishInput()">Finish</button>
+  </form>
+  
+  <div id="results"></div>
+  
+ <h2> <a href="../index.html"> CMWEB200 Homepage </a></h2> 
+  </body>
+<script src="../assets/js/lab3p2.js"></script>
+
+ </html>

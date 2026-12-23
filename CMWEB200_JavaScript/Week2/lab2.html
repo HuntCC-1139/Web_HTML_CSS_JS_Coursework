@@ -1,0 +1,60 @@
+ <!DOCTYPE html>
+        <html>
+          <head>
+            <title>Shopping List</title>
+            <link rel="stylesheet" href="../assets/css/shopping.css">
+          </head>
+          <body>
+            <h1 id="myHeading"> Shopping list </h1>
+			
+            <p class="intro">Your <span class="intro__span">personal</span> shopping list.</p>    
+			
+            <button id="toggleList" class="togglebutton">Hide list</button>
+			<br>
+			<br>
+			
+			<label for="firstname">First Name</label>
+			<br>
+			<input type="text" name="firstname" id="firstname">
+			
+			<br>
+			
+            <div class="list">
+                <p class="description">Type a <span>colour<span> to change list colour</p>
+                <input type="text" class="userInput">
+                <button class="description"> Change List color</button>
+				
+                <ul>
+                  <li>pizza</li>
+                  <li>pasta</li>
+                  <li>cat</li>
+                  <li>pens</li>
+				  <li>football</li>
+                </ul>
+				<label for="item">Product name</label>
+				<br>
+                <input type="text" class="addItemInput" id="item">
+                <button class="addItemButton"> Add Item </button>
+              <button class="removeItemButton"> Remove Last item </button>
+			    
+			  
+			<!-- Local storage save -->
+			   <button onclick="save()">Save</button>			
+			<button onclick="set()">Update from Saved</button>
+			<button onclick="erase()">Clear items from storage</button>
+			 
+			 </div>
+			 
+			 
+			 
+			  
+            
+			 
+			 
+			 
+          <script src="../assets/js/shopping.js"></script>
+		  
+		  <h2> <a href="../index.html"> CMWEB200 Homepage </a></h2>
+		  
+          </body>
+        </html>
